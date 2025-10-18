@@ -4,14 +4,13 @@ import Shop from "./pages/Shop";
 import Product from "./pages/Product";
 import ShopCategory from "./pages/ShopCategory";
 import Cart from "./pages/Cart";
-// import LoginSignup from "./pages/LoginSignup";
 import { Route, Routes } from "react-router-dom";
 import Footer from "./components/Footer/Footer";
 import menBanner from "./components/assets/banner_mens.png"
 import womenBanner from './components/assets/banner_women.png'
 import kidsBanner from  './components/assets/banner_kids.png'
-import Login from "../../log/src/components/Login";
-import Register from "../../log/src/components/Register";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
 
 const App = () => {
   return (
@@ -26,7 +25,6 @@ const App = () => {
           <Route path=":productId" element={<Product />} />
         </Route>
         <Route path="/cart" element={<Cart />} />
-        {/* <Route path="/login" element={<LoginSignup />} /> */}
         <Route path="/login" element={<Login/>}></Route>
         <Route path="/register" element={<Register/>}></Route>
       </Routes>
